@@ -247,3 +247,9 @@ portugues-brasileiro/README.md        Instrucoes curtas dentro do pacote do mod
 ```
 
 Arquivos internos de trabalho e a copia local do jogo nao devem ser distribuidos.
+
+## Licença
+
+**Código e ferramentas:** [GNU AGPL v3.0](LICENSE).
+
+O conteúdo original da tradução e a documentação seguem a [CC0 1.0](./LICENSE-CONTENT).
